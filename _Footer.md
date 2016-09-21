@@ -1,1 +1,1 @@
-## [Home](https://github.com/DarkWav/VAC/wiki)<br>[Back to Code](https://github.com/DarkWav/VAC)<br>[Latest Phar](https://darkwav.github.io/ac/VAC_v3.0.0.phar)
+## [Home](https://github.com/DarkWav/VAC/wiki)<br>[Back to Code](https://github.com/DarkWav/VAC)<br>[Latest Phar](http://www.simonvogl.de/resources/versions_new/$this->BUILD_CURRENT_PHAR)
