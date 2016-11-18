@@ -1,3 +1,3 @@
 ## Hello guys! Today i am looking forward to announce the VAC 3.1.0 Update coming out this weekend!<br>The following will be changed:
-### - VACs code parts of detection will be released OBFUSCATED.<br>- VAC WILL have a AntiAimBot/AntiKillAura/AntiAimAura/AntiAngle<br>- VAC is going to have a full combat protection.<br>- VAC will get a full AntiCheat Solution.<br>- VACs MaxRange may be decreased within 3.1.0.
+### - VACs code parts of detection will be released OBFUSCATED.<br>- VAC WILL have a AntiAimBot/AntiKillAura/AntiAimAura/AntiAngle<br>- VAC is going to have a full combat protection.<br>- VAC will get a full AntiCheat Solution.<br>- VACs MaxRange may be decreased within 3.1.0.<br>- VAC will support costum punishments by having command support.<br>- VACs bypass permissions will only work if enabled in config to make the plugin more secure.
 ## Im working hard to release this update but i still have to test the KillAura heuristics.
