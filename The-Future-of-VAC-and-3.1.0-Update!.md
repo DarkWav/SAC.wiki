@@ -1,2 +1,2 @@
 ## Hello guys! Today i am looking forward to announce the VAC 3.1.0 Update coming out this weekend!<br>The following will be changed:
-### * VACs code parts of detection will be released OBFUSCATED.<br>* VAC WILL have a AntiAimBot/AntiKillAura/AntiAimAura/AntiAngle
+###  * VACs code parts of detection will be released OBFUSCATED.<br> * VAC WILL have a AntiAimBot/AntiKillAura/AntiAimAura/AntiAngle
