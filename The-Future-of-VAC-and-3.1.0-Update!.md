@@ -1,1 +1,1 @@
-## Hello guys! Today i am looking forward to announce the VAC 3.1.0 Update coming out this weekend!
+## Hello guys! Today i am looking forward to announce the VAC 3.1.0 Update coming out this weekend!<br>The following will be changed:
