@@ -7,3 +7,4 @@ If someone says he bypassed fly than he got probably detected by Glide. The Same
 detected.
 7. HighJump is not BunnyHop! dont confuse them.
 8. ForceOP bypassing is only possible if the hacker knows the permission. if you have forceOP bypasses, change the permission. (dont forget to do this in plugin.yml as well.)
+9. Someone that says NoDownGlide is working is wrong. It is cought by fly after a decent time.
