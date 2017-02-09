@@ -1,3 +1,3 @@
 # Welcome to the SAC wiki!<br>
 ## Quick Links:
-### [Download 1 (Download Server)](https://imgcl.co/plugins/52/download?version=1070)<br>[Download 2 (AntiCheat Wiki)](https://github.com/DarkWav/AntiCheat/wiki/Downloads)<br>[Issues/Help/Support](https://github.com/DarkWav/SAC/issues)<br>[Pull requests](https://github.com/DarkWav/VAC/pulls)<br>[About Bypasses](https://github.com/DarkWav/SAC/wiki/About-Bypasses)
+### [Download 1 (Download Server)](https://imgcl.co/plugins/52/download?version=1070)<br>[Download 2 (Wiki / Free)](https://github.com/DarkWav/SAC/wiki/Downloads)<br>[Issues/Help/Support](https://github.com/DarkWav/SAC/issues)<br>[Pull requests](https://github.com/DarkWav/VAC/pulls)<br>[About Bypasses](https://github.com/DarkWav/SAC/wiki/About-Bypasses)
