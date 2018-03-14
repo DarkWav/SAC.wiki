@@ -1,4 +1,0 @@
-# EDIT: THE KILLAURA HEURISTICS AREN´T WORKING RIGHT, THE UPDATE IS DELAYED.
-## Hello guys! Today i am looking forward to announce the SAC 3.1.0 Update coming out this weekend!<br>The following will be changed:
-### - SACs code parts of detection will be released OBFUSCATED.<br>- SACs AntiFly will no longer be exploitable.<br>- SAC WILL have a AntiAimBot/AntiKillAura/AntiAimAura<br>- SAC is going to have a full combat protection.<br>- SAC will get a full AntiCheat Solution.<br>- SACs MaxRange may be decreased within 3.1.0.<br>- SAC will support costum punishments by having command support.<br>- SACs bypass permissions will only work if enabled in config to make the plugin more secure.<br>- SACs AniClimb/AntiHighJump will get removed. Sorry.
-## Im working hard to release this update but i still have to test the KillAura heuristics.
