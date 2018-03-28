@@ -1,2 +1,2 @@
 # [Switch to AntiCheat Wiki](https://github.com/DarkWav/AntiCheat/wiki)
-## [Home](https://github.com/DarkWav/SAC/wiki)<br>[Back to Code](https://github.com/DarkWav/SAC)<br>[Latest Phar](https://darkwav.github.io/ac/SAC_v3.3.8.phar)
+## [Home](https://github.com/DarkWav/SAC/wiki)<br>[Back to Code](https://github.com/DarkWav/SAC)<br>[Latest Phar](https://darkwav.github.io/ac/SAC_v3.3.9.phar)
