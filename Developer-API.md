@@ -11,6 +11,7 @@
 > <br>**_sac.regen - Allows Players to bypass all Regen Checks_**
 > <br>**_sac.forcegamemode - Allows Players to bypass all ForceGameMode Checks_**
 > <br>**_sac.admin - Allows Players to see SAC's Debug_**
+
 <br>**_sac - Allows Players to see SAC's Debug and bypass ALL Checks_**
 **<br>To exclude a Player, simply give him the appropriate bypass permission.**
 **<br>To deexclue a Player, take away the Permission from him again.**
