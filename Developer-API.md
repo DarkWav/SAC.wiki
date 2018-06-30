@@ -1,7 +1,7 @@
 SAC has a simple Developer API to allow Plugins to exclue Players from certain checks temorairly or permanently.
 SAC's API is based on permissions, I listed all of them below. Next to the permission, you will see their function.
-<br>**_sac.fly - Allows Players to bypass all Fly, Speed and Glide Checks_**
-<br>**_sac.glide - Allows Players to bypass all Glide Checks_**
+<br>* **_sac.fly - Allows Players to bypass all Fly, Speed and Glide Checks_**
+<br>* **_sac.glide - Allows Players to bypass all Glide Checks_**
 <br>**_sac.speed - Allows Players to bypass all Speed Checks_**
 <br>**_sac.reach - Allows Players to bypass all Reach Checks_**
 <br>**_sac.noclip - Allows Players to bypass all NoClip/Phase Checks_**
