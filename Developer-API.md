@@ -7,10 +7,8 @@
 > <br>**_sac.speed - Allows Players to bypass all Speed Checks_**
 > <br>**_sac.reach - Allows Players to bypass all Reach Checks_**
 > <br>**_sac.noclip - Allows Players to bypass all NoClip/Phase Checks_**
-> <br>**_sac.instantkill - Allows Players to bypass all FastClick Checks_**
 > <br>**_sac.killaura - Allows Players to bypass all KillAura and FastClick Checks_**
 > <br>**_sac.regen - Allows Players to bypass all Regen Checks_**
-> <br>**_sac.forcegamemode - Allows Players to bypass all ForceGameMode Checks_**
 > <br>**_sac.admin - Allows Players to see SAC's Debug_**
 > <br>**_sac - Allows Players to see SAC's Debug and bypass ALL Checks_**
 
