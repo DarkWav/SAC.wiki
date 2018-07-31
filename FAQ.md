@@ -1,0 +1,25 @@
+Frequently asked questions:
+
+Q: Is SAC compatible with pocketmine's native AntiCheat?
+
+A: Yes, absolutely.
+
+
+Q: Is SAC compatible with forks of PMMP?
+
+A: Its possible to install SAC on forks of PMMP, however in this case there is not guarantee for SAC to work correctly.
+
+
+Q: Is sac perfocmance friendly and able to run on huge servers?
+
+A: SAC's development is not priorized on performance but on functionallity. It should run well on small servers but on huge ones it can generate high CPU/Memory usage, therefor requires a strong server hardware.
+
+
+Q: Why does SAC protect me from cheats PMMP already covered?
+
+A: SAC's alternate Speed/Fly/NoClip checks are ment to be able to both supplement and replace pocketmine's native checks. It can harden you server against bypasses or replace PMMP's AntiCheat if it's Glitchy for you.
+
+
+Q: Why is the KillAura check so complicated?
+
+A: Modern KillAuras don't fall for simple Angle or FakeEntity checks any more. Therefor advanced Heuristics are needed in order to detect them.
