@@ -7,7 +7,7 @@ A: Yes, absolutely.
 
 Q: Is SAC compatible with forks of PMMP?
 
-A: Its possible to install SAC on forks of PMMP, however in this case there is not guarantee for SAC to work correctly.
+A: Its possible to install SAC on forks of PMMP, however in this case there is no guarantee for SAC to work correctly.
 <br><br>
 
 Q: Is SAC perfocmance friendly and able to run on huge servers?
