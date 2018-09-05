@@ -1,5 +1,10 @@
 Frequently asked questions:
 
+Q: Is SAC free to use?
+
+A: Yes, SAC is completely free to use in meaning of both freedom and price, as long as you
+do not violate the terms of the Gnu General Public License.
+ 
 Q: Is SAC compatible with pocketmine's native AntiCheat?
 
 A: Yes, absolutely.
