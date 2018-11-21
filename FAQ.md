@@ -24,6 +24,7 @@ A: SAC's development is not priorized on performance but on functionallity. It s
 Q: Why does SAC protect me from cheats PMMP already covered?
 
 A: SAC's alternate Speed/Fly/NoClip checks are ment to be able to both supplement and replace pocketmine's native checks. It can harden you server against bypasses or replace PMMP's AntiCheat if it's Glitchy for you.
+Additionally, it is not possible to make a proper AntiClimb and AntiGlide without having an own, independent fly check.
 <br><br>
 
 Q: Why is the KillAura check so complicated?
